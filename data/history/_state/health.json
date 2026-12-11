@@ -1,1 +1,1 @@
-{"seed/people":{"since":"2026-12-10T18:13:13+09:00","n":1,"err":"HTTPError: 500 Server Error: Internal Server Error for url: https://query.wikidata.org/sparql","last":"2026-12-10T18:13:13+09:00"}}
+{"seed/people":{"since":"2026-12-10T18:13:13+09:00","n":2,"err":"HTTPError: 500 Server Error: Internal Server Error for url: https://query.wikidata.org/sparql","last":"2026-12-11T19:13:04+09:00"}}
